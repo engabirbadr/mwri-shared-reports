@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="لوحة عرض التقارير الشهرية - وزارة الموارد المائية والري">
+<title>التقرير التنفيذي | وزارة الموارد المائية والري</title>
+<style>
+:root{--navy:#173e55;--teal:#167a73;--wine:#7a173e;--gold:#b68b3b;--ink:#24343d;--muted:#687983;--line:#e1e8eb;--bg:#f3f6f7;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+header{background:linear-gradient(115deg,#173e55,#216b72);color:#fff;padding:22px 24px}
+.head{max-width:1200px;margin:auto;display:flex;align-items:center;gap:15px}.mark{width:48px;height:48px;border:1px solid #ffffff55;border-radius:14px;display:grid;place-items:center;background:#ffffff16;font-size:25px}.ministry{font-size:12px;opacity:.85}.brand{font-size:21px;font-weight:750}.tag{margin-right:auto;text-align:left;font-size:12px;opacity:.85}
+main{max-width:1200px;margin:26px auto;padding:0 20px 36px}.hero{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.eyebrow{color:var(--teal);font-size:12px;font-weight:750}.hero h1{margin:3px 0;font-size:28px;color:var(--navy)}.hero p{margin:0;color:var(--muted);font-size:13px}.period{background:#fff;border:1px solid var(--line);padding:10px 15px;border-radius:12px;min-width:170px}.period small{display:block;color:var(--muted)}.period strong{font-size:15px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;margin-bottom:16px;box-shadow:0 8px 25px #193b4b0a}.panel h2{font-size:16px;color:var(--navy);margin:0 0 14px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.kpi{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;min-height:115px}.kpi label{font-size:12px;color:var(--muted);font-weight:650}.value{font-size:28px;font-weight:800;margin-top:8px;color:var(--navy);font-variant-numeric:tabular-nums}.kpi:nth-child(2) .value{color:var(--teal)}.kpi:nth-child(3) .value{color:var(--wine)}.kpi:nth-child(4) .value{color:var(--gold)}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px}.chart{min-height:270px}.chart svg{width:100%;height:auto;display:block}.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin-top:8px}.dot{display:inline-block;width:9px;height:9px;border-radius:3px;margin-left:5px}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}th{background:#edf3f4;color:#315361;text-align:right;padding:11px}td{padding:10px 11px;border-top:1px solid #edf0f1}td.num{text-align:center;font-variant-numeric:tabular-nums}
+.infographic{background:#f8fafb;border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.info-item{text-align:center;padding:13px 8px;background:#fff;border-radius:10px;border:1px solid var(--line)}.info-item b{display:block;font-size:23px;color:var(--navy)}.info-item span{font-size:11px;color:var(--muted)}
+.empty{background:#fff;border:1px dashed #b9c9ce;border-radius:16px;padding:32px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--navy);font-size:18px;margin-bottom:7px}.empty p{margin:0;font-size:13px}
+footer{max-width:1200px;margin:0 auto;padding:0 20px 25px;color:#87949a;font-size:11px;display:flex;justify-content:space-between;gap:10px}
+.hidden{display:none!important}
+@media(max-width:800px){.kpis{grid-template-columns:repeat(2,1fr)}.charts{grid-template-columns:1fr}.hero{align-items:flex-start;flex-direction:column}.period{width:100%}.infographic{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){header{padding:16px}.brand{font-size:17px}.tag{display:none}main{padding:0 12px 25px;margin-top:16px}.hero h1{font-size:23px}.panel{padding:14px}.value{font-size:23px}footer{padding:0 12px 20px;flex-direction:column}}
+@media print{body{background:#fff}.panel,.kpi{box-shadow:none;break-inside:avoid}header{print-color-adjust:exact;-webkit-print-color-adjust:exact}footer{padding-top:12px}}
+</style>
+</head>
+<body>
+<header><div class="head"><div class="mark" aria-hidden="true">◈</div><div><div class="ministry">وزارة الموارد المائية والري</div><div class="brand">لوحة التقارير التنفيذية</div></div><div class="tag">عرض التقرير الشهري<br>نسخة مخصصة للقراءة فقط</div></div></header>
+<main>
+<section class="hero"><div><div class="eyebrow">المؤشرات التنفيذية</div><h1 id="reportTitle">متابعة محاضر التلوث بالمجارى المائية</h1><p id="reportSubtitle">ملخص موحد لنتائج الإدارات العامة للري</p></div><div class="period"><small>الفترة / تاريخ التقرير</small><strong id="period">—</strong></div></section>
+<div id="emptyState" class="empty"><strong>لم يتم نشر تقرير على هذه الصفحة بعد</strong><p>هذه صفحة عرض مستقلة. ستظهر بيانات التقرير والرسوم البيانية هنا بعد نشر ملف بيانات التقرير المعتمد.</p></div>
+<div id="reportContent" class="hidden">
+<section class="kpis">
+<article class="kpi"><label>عدد الإدارات</label><div class="value" id="adminsCount">—</div></article>
+<article class="kpi"><label>إجمالي محاضر إلقاء المخلفات</label><div class="value" id="garbageTotal">—</div></article>
+<article class="kpi"><label>إجمالي محاضر إلقاء الصرف الصحي</label><div class="value" id="sewageTotal">—</div></article>
+<article class="kpi"><label>إجمالي المتحصلات</label><div class="value" id="collectionsTotal">—</div></article>
+</section>
+<section class="panel"><h2>ملخص المؤشرات</h2><div class="infographic" id="infographic"></div></section>
+<section class="charts">
+<article class="panel chart"><h2>مقارنة محاضر المخلفات والصرف الصحي</h2><div id="comparisonChart"></div><div class="legend"><span><i class="dot" style="background:#167a73"></i>المخلفات</span><span><i class="dot" style="background:#7a173e"></i>الصرف الصحي</span></div></article>
+<article class="panel chart"><h2>الاتجاه الشهري لإجمالي المحاضر</h2><div id="trendChart"></div></article>
+</section>
+<section class="panel"><h2>ملخص الإدارات</h2><div class="table-wrap"><table><thead><tr><th>الإدارة</th><th>محاضر المخلفات</th><th>محاضر الصرف الصحي</th><th>المتحصلات</th></tr></thead><tbody id="adminRows"></tbody></table></div></section>
+</div>
+</main>
+<footer><span>وزارة الموارد المائية والري</span><span>صفحة عرض فقط — لا تتضمن أدوات تحميل أو تعديل البيانات</span></footer>
+<script>
+const fmt = n => Number(n||0).toLocaleString('ar-EG');
+function el(id){return document.getElementById(id)}
+function svgBars(items, grouped){
+ if(!items.length)return '<p style="color:#687983;font-size:12px">لا توجد بيانات شهرية متاحة.</p>';
+ const W=620,H=220,L=38,R=14,T=16,B=178,vals=items.flatMap(x=>grouped?[+x.garbage||0,+x.sewage||0]:[+x.total||0]),max=Math.max(1,...vals)*1.15,gw=(W-L-R)/items.length,ch=B-T;let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="رسم بياني">';
+ for(let i=0;i<=4;i++){let y=T+ch*i/4;s+='<line x1="'+L+'" y1="'+y+'" x2="'+(W-R)+'" y2="'+y+'" stroke="#e7edef"/>'}
+ items.forEach((d,i)=>{let center=L+i*gw+gw/2,bw=Math.min(grouped?22:38,gw*.28);let vals2=grouped?[[+d.garbage||0,'#167a73',center-bw-2],[+d.sewage||0,'#7a173e',center+2]]:[[+d.total||0,'#315f79',center-bw/2]];
+ vals2.forEach(([v,c,x])=>{let h=v/max*ch;s+='<rect x="'+x+'" y="'+(B-h)+'" width="'+bw+'" height="'+Math.max(1,h)+'" rx="4" fill="'+c+'"/>'});
+ s+='<text x="'+center+'" y="199" text-anchor="middle" font-size="11" fill="#5e7078">'+String(d.label||d.month||'')+'</text>'});
+ return s+'</svg>';
+}
+async function loadReport(){
+ try{
+  const response=await fetch('./report.json',{cache:'no-store'});
+  if(!response.ok)throw new Error('not-published');
+  const d=await response.json();
+  if(d.published!==true)throw new Error('not-published');
+  el('reportTitle').textContent=d.title||'متابعة محاضر التلوث بالمجارى المائية';
+  el('reportSubtitle').textContent=d.subtitle||'ملخص موحد لنتائج الإدارات العامة للري';
+  el('period').textContent=d.period||'—';
+  const m=d.metrics||{};
+  el('adminsCount').textContent=fmt(m.adminsCount);
+  el('garbageTotal').textContent=fmt(m.garbageTotal);
+  el('sewageTotal').textContent=fmt(m.sewageTotal);
+  el('collectionsTotal').textContent=fmt(m.collectionsTotal);
+  el('infographic').innerHTML=[
+   ['الإدارات',m.adminsCount],['محاضر المخلفات',m.garbageTotal],['محاضر الصرف الصحي',m.sewageTotal],['المتحصلات',m.collectionsTotal]
+  ].map(x=>'<div class="info-item"><b>'+fmt(x[1])+'</b><span>'+x[0]+'</span></div>').join('');
+  const monthly=Array.isArray(d.monthly)?d.monthly:[];
+  el('comparisonChart').innerHTML=svgBars(monthly,true);
+  el('trendChart').innerHTML=svgBars(monthly.map(x=>({label:x.label||x.month,total:(+x.garbage||0)+(+x.sewage||0)})),false);
+  el('adminRows').innerHTML=(Array.isArray(d.administrations)?d.administrations:[]).map(a=>'<tr><td>'+safe(a.name)+'</td><td class="num">'+fmt(a.garbage)+'</td><td class="num">'+fmt(a.sewage)+'</td><td class="num">'+fmt(a.collections)+'</td></tr>').join('');
+  el('emptyState').classList.add('hidden');el('reportContent').classList.remove('hidden');
+ }catch(e){el('emptyState').classList.remove('hidden');el('reportContent').classList.add('hidden')}
+}
+function safe(v){return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+loadReport();
+</script>
+</body>
+</html>
