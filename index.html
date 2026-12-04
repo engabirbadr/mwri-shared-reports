@@ -58,7 +58,7 @@ function svgBars(items, grouped){
 }
 async function loadReport(){
  try{
-  const response=await fetch('./report.json',{cache:'no-store'});
+  const reportKey=new URLSearchParams(location.search).get('report');\n  const dataUrl=reportKey ? './reports/'+encodeURIComponent(reportKey)+'.json' : './report.json';\n  const response=await fetch(dataUrl,{cache:'no-store'});
   if(!response.ok)throw new Error('not-published');
   const d=await response.json();
   if(d.published!==true)throw new Error('not-published');
