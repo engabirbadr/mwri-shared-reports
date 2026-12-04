@@ -1,0 +1,14 @@
+{
+  "published": false,
+  "title": "متابعة محاضر التلوث بالمجارى المائية",
+  "subtitle": "ملخص موحد لنتائج الإدارات العامة للري",
+  "period": "",
+  "metrics": {
+    "adminsCount": null,
+    "garbageTotal": null,
+    "sewageTotal": null,
+    "collectionsTotal": null
+  },
+  "monthly": [],
+  "administrations": []
+}
