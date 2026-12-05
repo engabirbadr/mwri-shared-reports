@@ -14,7 +14,7 @@ main{max-width:1200px;margin:26px auto;padding:0 20px 36px}.hero{display:flex;ju
 .panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;margin-bottom:16px;box-shadow:0 8px 25px #193b4b0a}.panel h2{font-size:16px;color:var(--navy);margin:0 0 14px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.kpi{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;min-height:115px}.kpi label{font-size:12px;color:var(--muted);font-weight:650}.value{font-size:28px;font-weight:800;margin-top:8px;color:var(--navy);font-variant-numeric:tabular-nums}.kpi:nth-child(2) .value{color:var(--teal)}.kpi:nth-child(3) .value{color:var(--wine)}.kpi:nth-child(4) .value{color:var(--gold)}
 .charts{display:grid;grid-template-columns:1fr 1fr;gap:16px}.chart{min-height:270px}.chart svg{width:100%;height:auto;display:block}.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin-top:8px}.dot{display:inline-block;width:9px;height:9px;border-radius:3px;margin-left:5px}
 .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}th{background:#edf3f4;color:#315361;text-align:right;padding:11px}td{padding:10px 11px;border-top:1px solid #edf0f1}td.num{text-align:center;font-variant-numeric:tabular-nums}
-.infographic-box{background:#fbfcfb;border:1px solid var(--line);border-radius:14px;padding:12px;overflow:hidden}.infographic-render{position:relative;width:100%;line-height:0}.infographic-render svg{width:100%;height:auto;display:block}.infographic-render .ministry-logo-overlay{position:absolute;left:.69%;top:.43%;width:6.56%;height:auto;display:block;object-fit:contain;z-index:5;pointer-events:none}
+.infographic-box{background:#fbfcfb;border:1px solid var(--line);border-radius:14px;padding:12px;overflow:hidden}.infographic-render{position:relative;width:100%;line-height:0}.infographic-render svg{width:100%;height:auto;display:block}.infographic-render .ministry-logo-overlay{position:absolute;left:.69%;top:.43%;width:6.56%;height:auto;display:block;object-fit:contain;z-index:5;pointer-events:none}.infographic-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}.infographic-toolbar h2{margin:0}.download-infographic-btn{border:0;border-radius:10px;background:#167a73;color:#fff;padding:10px 18px;font:650 14px "Segoe UI",Tahoma,Arial,sans-serif;cursor:pointer}.download-infographic-btn:hover{background:#11665f}.download-infographic-btn:disabled{opacity:.65;cursor:wait}
 .empty{background:#fff;border:1px dashed #b9c9ce;border-radius:16px;padding:32px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--navy);font-size:18px;margin-bottom:7px}.empty p{margin:0;font-size:13px}
 footer{max-width:1200px;margin:0 auto;padding:0 20px 25px;color:#87949a;font-size:11px;display:flex;justify-content:space-between;gap:10px}
 .hidden{display:none!important}
@@ -35,7 +35,7 @@ footer{max-width:1200px;margin:0 auto;padding:0 20px 25px;color:#87949a;font-siz
 <article class="kpi"><label>إجمالي محاضر إلقاء الصرف الصحي</label><div class="value" id="sewageTotal">—</div></article>
 <article class="kpi"><label>إجمالي المتحصلات</label><div class="value" id="collectionsTotal">—</div></article>
 </section>
-<section class="panel infographic-panel"><h2>الإنفوجرافيك التنفيذي</h2><div class="infographic-box" id="infographic"><div class="empty">جارٍ تجهيز الإنفوجرافيك…</div></div></section>
+<section class="panel infographic-panel"><div class="infographic-toolbar"><h2>الإنفوجرافيك التنفيذي</h2><button id="downloadInfographicBtn" class="download-infographic-btn" type="button">تنزيل الإنفوجرافيك</button></div><div class="infographic-box" id="infographic"><div class="empty">جارٍ تجهيز الإنفوجرافيك…</div></div></section>
 <section class="charts">
 <article class="panel chart"><h2>مقارنة محاضر المخلفات والصرف الصحي</h2><div id="comparisonChart"></div><div class="legend"><span><i class="dot" style="background:#167a73"></i>المخلفات</span><span><i class="dot" style="background:#7a173e"></i>الصرف الصحي</span></div></article>
 <article class="panel chart"><h2>الاتجاه الشهري لإجمالي المحاضر</h2><div id="trendChart"></div></article>
@@ -43,7 +43,7 @@ footer{max-width:1200px;margin:0 auto;padding:0 20px 25px;color:#87949a;font-siz
 <section class="panel"><h2>ملخص الإدارات</h2><div class="table-wrap"><table><thead><tr><th>الإدارة</th><th>محاضر المخلفات</th><th>محاضر الصرف الصحي</th><th>المتحصلات</th></tr></thead><tbody id="adminRows"></tbody></table></div></section>
 </div>
 </main>
-<footer><span>وزارة الموارد المائية والري</span><span>صفحة عرض فقط — لا تتضمن أدوات تحميل أو تعديل البيانات</span></footer>
+<footer><span>وزارة الموارد المائية والري</span><span>صفحة عرض فقط — تتيح تنزيل الإنفوجرافيك ولا تتضمن أدوات تعديل البيانات</span></footer>
 <script>
 const fmt = n => Number(n||0).toLocaleString('ar-EG');
 function el(id){return document.getElementById(id)}
@@ -161,7 +161,7 @@ function renderExecutiveInfographic(d){
  preview.innerHTML='<div class="infographic-render">'+pieces.join('')+'</div>';
  const logo=document.createElement('img');
  logo.className='ministry-logo-overlay';logo.alt='شعار وزارة الموارد المائية والري';
- logo.src='https://raw.githubusercontent.com/engabirbadr/mwri-smart-reports/main/assets/ministry_logo.png';
+ logo.crossOrigin='anonymous';logo.src='https://raw.githubusercontent.com/engabirbadr/mwri-smart-reports/main/assets/ministry_logo.png';
  logo.draggable=false;logo.addEventListener('error',()=>{logo.style.display='none'});
  preview.querySelector('.infographic-render').appendChild(logo);
 }
@@ -190,7 +190,58 @@ async function loadReport(){
   el('emptyState').classList.add('hidden');el('reportContent').classList.remove('hidden');
  }catch(e){el('emptyState').classList.remove('hidden');el('reportContent').classList.add('hidden')}
 }
+
+async function downloadInfographicPng(){
+ const button=el('downloadInfographicBtn');
+ const svg=el('infographic').querySelector('.infographic-render svg');
+ const logo=el('infographic').querySelector('.ministry-logo-overlay');
+ if(!svg||!logo){alert('الإنفوجرافيك غير جاهز للتنزيل بعد.');return}
+ const oldLabel=button.textContent;
+ button.disabled=true;button.textContent='جارٍ تجهيز الصورة…';
+ let objectUrl=null;
+ try{
+  if(!logo.complete) await new Promise((resolve,reject)=>{
+   logo.addEventListener('load',resolve,{once:true});
+   logo.addEventListener('error',()=>reject(new Error('تعذر تحميل شعار الوزارة.')),{once:true});
+  });
+  if(!logo.naturalWidth) throw new Error('تعذر تحميل شعار الوزارة.');
+  const markup=new XMLSerializer().serializeToString(svg);
+  const svgBlob=new Blob([markup],{type:'image/svg+xml;charset=utf-8'});
+  objectUrl=URL.createObjectURL(svgBlob);
+  const image=new Image();
+  await new Promise((resolve,reject)=>{
+   image.onload=resolve;
+   image.onerror=()=>reject(new Error('تعذر تحويل الإنفوجرافيك إلى صورة.'));
+   image.src=objectUrl;
+  });
+  const scale=2;
+  const viewBox=svg.viewBox&&svg.viewBox.baseVal;
+  const width=viewBox&&viewBox.width?viewBox.width:Number(svg.getAttribute('width'))||3200;
+  const height=viewBox&&viewBox.height?viewBox.height:Number(svg.getAttribute('height'))||2310;
+  const canvas=document.createElement('canvas');
+  canvas.width=Math.round(width*scale);canvas.height=Math.round(height*scale);
+  const context=canvas.getContext('2d');
+  if(!context) throw new Error('تعذر إنشاء مساحة الصورة.');
+  context.fillStyle='#F3F6F9';context.fillRect(0,0,canvas.width,canvas.height);
+  context.drawImage(image,0,0,canvas.width,canvas.height);
+  context.drawImage(logo,22*scale,10*scale,210*scale,210*scale);
+  const png=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+  if(!png) throw new Error('تعذر إنشاء ملف PNG.');
+  const pngUrl=URL.createObjectURL(png);
+  const link=document.createElement('a');
+  link.href=pngUrl;link.download='تقرير محاضر التلوث والمخلفات.png';
+  document.body.appendChild(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(pngUrl),2000);
+ }catch(error){
+  alert('تعذر تنزيل الإنفوجرافيك: '+(error.message||error));
+ }finally{
+  if(objectUrl)URL.revokeObjectURL(objectUrl);
+  button.disabled=false;button.textContent=oldLabel;
+ }
+}
+
 function safe(v){return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+el('downloadInfographicBtn').addEventListener('click',downloadInfographicPng);
 loadReport();
 </script>
 </body>
