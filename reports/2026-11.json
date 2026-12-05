@@ -5,49 +5,56 @@
   "period": "٣٠ نوفمبر ٢٠٢٦",
   "metrics": {
     "adminsCount": 32,
-    "garbageTotal": 7851,
-    "sewageTotal": 1275,
+    "garbageTotal": 7179,
+    "sewageTotal": 1075,
     "collectionsTotal": 444371.21
   },
   "monthly": [
     {
-      "month": 6,
-      "label": "يونيو",
+      "month": "7",
+      "label": "يوليو",
+      "garbage": 0,
+      "sewage": 0,
+      "total": 0
+    },
+    {
+      "month": "2026-06",
+      "label": "يونيو 2026",
       "garbage": 1254,
       "sewage": 186,
       "total": 1440
     },
     {
-      "month": 7,
-      "label": "يوليو",
+      "month": "2026-07",
+      "label": "يوليو 2026",
       "garbage": 3273,
       "sewage": 424,
       "total": 3697
     },
     {
-      "month": 8,
-      "label": "أغسطس",
+      "month": "2026-08",
+      "label": "أغسطس 2026",
       "garbage": 1673,
       "sewage": 174,
       "total": 1847
     },
     {
-      "month": 9,
-      "label": "سبتمبر",
+      "month": "2026-09",
+      "label": "سبتمبر 2026",
       "garbage": 785,
       "sewage": 163,
       "total": 948
     },
     {
-      "month": 10,
-      "label": "أكتوبر",
+      "month": "2026-10",
+      "label": "أكتوبر 2026",
       "garbage": 619,
       "sewage": 186,
       "total": 805
     },
     {
-      "month": 11,
-      "label": "نوفمبر",
+      "month": "2026-11",
+      "label": "نوفمبر 2026",
       "garbage": 247,
       "sewage": 142,
       "total": 389
@@ -99,7 +106,7 @@
     {
       "name": "الإدارة العامة لرى بنى سويف",
       "garbage": 0,
-      "sewage": 1,
+      "sewage": 0,
       "collections": 0
     },
     {
@@ -134,8 +141,8 @@
     },
     {
       "name": "الإدارة العامة لرى المنوفية",
-      "garbage": 246,
-      "sewage": 87,
+      "garbage": 0,
+      "sewage": 0,
       "collections": 0
     },
     {
@@ -146,8 +153,8 @@
     },
     {
       "name": "الإدارة العامة لرى زفتى",
-      "garbage": 251,
-      "sewage": 26,
+      "garbage": 0,
+      "sewage": 0,
       "collections": 39246
     },
     {
@@ -164,8 +171,8 @@
     },
     {
       "name": "الإدارة العامة لرى الصالحية",
-      "garbage": 116,
-      "sewage": 75,
+      "garbage": 0,
+      "sewage": 0,
       "collections": 0
     },
     {
@@ -182,8 +189,8 @@
     },
     {
       "name": "الإدارة العامة لرى غرب الدقهلية",
-      "garbage": 59,
-      "sewage": 11,
+      "garbage": 0,
+      "sewage": 0,
       "collections": 0
     },
     {
