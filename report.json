@@ -1,14 +1,257 @@
 {
-  "published": false,
+  "published": true,
   "title": "متابعة محاضر التلوث بالمجارى المائية",
   "subtitle": "ملخص موحد لنتائج الإدارات العامة للري",
-  "period": "",
+  "period": "٣٠ نوفمبر ٢٠٢٦",
   "metrics": {
-    "adminsCount": null,
-    "garbageTotal": null,
-    "sewageTotal": null,
-    "collectionsTotal": null
+    "adminsCount": 32,
+    "garbageTotal": 7179,
+    "sewageTotal": 1075,
+    "collectionsTotal": 444371.21
   },
-  "monthly": [],
-  "administrations": []
+  "monthly": [
+    {
+      "month": "7",
+      "label": "يوليو",
+      "garbage": 0,
+      "sewage": 0,
+      "total": 0
+    },
+    {
+      "month": "2026-06",
+      "label": "يونيو 2026",
+      "garbage": 1254,
+      "sewage": 186,
+      "total": 1440
+    },
+    {
+      "month": "2026-07",
+      "label": "يوليو 2026",
+      "garbage": 3273,
+      "sewage": 424,
+      "total": 3697
+    },
+    {
+      "month": "2026-08",
+      "label": "أغسطس 2026",
+      "garbage": 1673,
+      "sewage": 174,
+      "total": 1847
+    },
+    {
+      "month": "2026-09",
+      "label": "سبتمبر 2026",
+      "garbage": 785,
+      "sewage": 163,
+      "total": 948
+    },
+    {
+      "month": "2026-10",
+      "label": "أكتوبر 2026",
+      "garbage": 619,
+      "sewage": 186,
+      "total": 805
+    },
+    {
+      "month": "2026-11",
+      "label": "نوفمبر 2026",
+      "garbage": 247,
+      "sewage": 142,
+      "total": 389
+    }
+  ],
+  "administrations": [
+    {
+      "name": "الإدارة العامة لرى أسوان",
+      "garbage": 179,
+      "sewage": 4,
+      "collections": 8730
+    },
+    {
+      "name": "الإدارة العامة لرى شرق قنا",
+      "garbage": 350,
+      "sewage": 66,
+      "collections": 92334.5
+    },
+    {
+      "name": "الإدارة العامة لرى غرب قنا",
+      "garbage": 528,
+      "sewage": 17,
+      "collections": 35700
+    },
+    {
+      "name": "الإدارة العامة لرى سوهاج",
+      "garbage": 661,
+      "sewage": 41,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى أسيوط",
+      "garbage": 638,
+      "sewage": 122,
+      "collections": 7960
+    },
+    {
+      "name": "الإدارة العامة لرى شرق المنيا",
+      "garbage": 455,
+      "sewage": 49,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى غرب المنيا",
+      "garbage": 294,
+      "sewage": 22,
+      "collections": 53203
+    },
+    {
+      "name": "الإدارة العامة لرى بنى سويف",
+      "garbage": 0,
+      "sewage": 0,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى شرق الفيوم",
+      "garbage": 28,
+      "sewage": 28,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى غرب الفيوم",
+      "garbage": 22,
+      "sewage": 0,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى الجيزة",
+      "garbage": 960,
+      "sewage": 66,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى حلوان",
+      "garbage": 106,
+      "sewage": 0,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى القليوبية",
+      "garbage": 581,
+      "sewage": 118,
+      "collections": 34758.5
+    },
+    {
+      "name": "الإدارة العامة لرى المنوفية",
+      "garbage": 0,
+      "sewage": 0,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى الغربية",
+      "garbage": 458,
+      "sewage": 50,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى زفتى",
+      "garbage": 0,
+      "sewage": 0,
+      "collections": 39246
+    },
+    {
+      "name": "الإدارة العامة لرى شرق الشرقية",
+      "garbage": 54,
+      "sewage": 194,
+      "collections": 111059.6
+    },
+    {
+      "name": "الإدارة العامة لرى غرب الشرقية",
+      "garbage": 117,
+      "sewage": 60,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى الصالحية",
+      "garbage": 0,
+      "sewage": 0,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى جنوب الدقهلية",
+      "garbage": 1,
+      "sewage": 10,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى شرق الدقهلية",
+      "garbage": 150,
+      "sewage": 19,
+      "collections": 9730.25
+    },
+    {
+      "name": "الإدارة العامة لرى غرب الدقهلية",
+      "garbage": 0,
+      "sewage": 0,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى البحيرة",
+      "garbage": 588,
+      "sewage": 0,
+      "collections": 41615
+    },
+    {
+      "name": "الإدارة العامة لرى غرب البحيرة",
+      "garbage": 154,
+      "sewage": 64,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى شرق كفر الشيخ",
+      "garbage": 417,
+      "sewage": 6,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى غرب كفر الشيخ",
+      "garbage": 96,
+      "sewage": 28,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى الاسماعيلية",
+      "garbage": 10,
+      "sewage": 22,
+      "collections": 10034.36
+    },
+    {
+      "name": "الإدارة العامة لرى النصر",
+      "garbage": 0,
+      "sewage": 0,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى النوبارية",
+      "garbage": 26,
+      "sewage": 41,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى السلام",
+      "garbage": 0,
+      "sewage": 1,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى دمياط",
+      "garbage": 306,
+      "sewage": 46,
+      "collections": 0
+    },
+    {
+      "name": "الإدارة العامة لرى قناطر الدلتا",
+      "garbage": 0,
+      "sewage": 1,
+      "collections": 0
+    }
+  ]
 }
